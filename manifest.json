@@ -1,0 +1,17 @@
+{
+    "name": "ZenYoutubeStopper",
+    "version": "1.0.0",
+    "manifest_version": 3,
+    "permissions": ["tabs"],
+    "background": {
+        "service_worker": "background.js"
+      },
+    "description": "Sample Chrome Extension",
+    "content_scripts": [
+      {
+        "matches": ["https://*.youtube.com/*"],
+        "js": ["content.js"]
+      }
+    ]
+  }
+  
